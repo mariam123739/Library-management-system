@@ -1,0 +1,4 @@
+﻿  Library_Management_System.cpp
+C:\Users\hp\Desktop\LearnC#\TestProject\Library_Management_System\Library_Management_System\Library_Management_System.cpp(59,1): warning C4715: 'Search': not all control paths return a value
+C:\Users\hp\Desktop\LearnC#\TestProject\Library_Management_System\Library_Management_System\Library_Management_System.cpp(107,1): warning C4715: 'isAvailable': not all control paths return a value
+  Library_Management_System.vcxproj -> C:\Users\hp\Desktop\LearnC#\TestProject\Library_Management_System\x64\Debug\Library_Management_System.exe
